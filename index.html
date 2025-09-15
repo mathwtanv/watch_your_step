@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Watch Your Step</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>Watch Your Step
+  <span id="info-btn">i</span></h1>
+
+  <!-- Modal overlay -->
+<div id="rules-modal">
+  <div id="rules-content">
+    <span id="close-rules">&times;</span>
+    <h2>Game Rules</h2>
+    <ol>
+      <p>In this game, the main aim is to stay on the rocks <i>and</i> earn points.
+      <br></br>
+      On your turn, 'roll' the fair six-sided die by pressing the button. 
+      Based on the face value, that many more steps forward are moved. 
+      <img src="images/1.png" alt="1" style="display: block; margin: 1rem auto; max-width: 100%; height: auto;" />
+      You can re-roll as many times until you decide to stop.. or you sink.
+      <img src="images/2.png" alt="2" style="display: block; margin: 1rem auto; max-width: 100%; height: auto;" />
+      Points are given depending on where you manage to finish your turn.
+      <br></br>
+      If you end your turn on the rock with a flag (the 6th rock) or beyond, you get one point:
+      <img src="images/3.png" alt="3" style="display: block; margin: 1rem auto; max-width: 100%; height: auto;" />
+      If you end your turn anywhere before the flag, you get no points: 
+      <img src="images/4.png" alt="4" style="display: block; margin: 1rem auto; max-width: 100%; height: auto;" />
+      If you end your turn on the 9th and final rock, you get three points:
+      <img src="images/5.png" alt="5" style="display: block; margin: 1rem auto; max-width: 100%; height: auto;" />
+      If you push your luck and roll a number that takes you past the 9th rock, you have not watched your step and you sink! Your turn ends immediately, and you lose a point.
+      <img src="images/6.png" alt="6" style="display: block; margin: 1rem auto; max-width: 100%; height: auto;" />
+      After all players have stopped or sunk, the players furthest along the path each get 2 points.
+      <img src="images/7.png" alt="7" style="display: block; margin: 1rem auto; max-width: 100%; height: auto;" />
+      The first player to reach <strong>12</strong> points triggers the end of the game: whoever has the most points at the end of that round wins!
+      If no player has reached 12 points by the end of a round, press either button to begin the next round and continue in this way until game end is triggered. Enjoy!
+      </p>
+    </ol>
+  </div>
+</div>
+
+  <div id="game-area">
+    <img src="images/watchurstep.png" id="board-img" alt="Watch Your Step Board">
+    <div id="tokens"></div>
+  </div>
+
+  <div id="controls">
+    <!-- <p id="turn-indicator">Player 1's turn</p> -->
+    <button id="roll-btn">Roll Die</button>
+  <button id="stop-btn" disabled>Stop</button>
+  </div>
+
+
+
+<div id="scoreboard">
+  <h2>Scores</h2>
+  <ul id="scores"></ul>
+</div>
+<p id="dice-result"></p>
+<div id="winner"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
